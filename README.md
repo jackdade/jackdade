@@ -36,8 +36,8 @@ Todos têm testes automáticos, executados a cada envio.
 
 | Área | O que uso |
 |---|---|
-| Servidor | C#, .NET, ASP.NET, Java, Spring Boot, Node.js, Python, GeneXus |
-| Banco de dados | SQL Server, MySQL, PostgreSQL, SQLite |
+| Servidor | C#, .NET, ASP.NET, Java, Spring Boot, Node.js, GeneXus |
+| Banco de dados | SQL Server, MySQL, PostgreSQL |
 | Interface | JavaScript, React, HTML, CSS |
 | Ferramentas | Git, Docker |
 
